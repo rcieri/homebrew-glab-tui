@@ -8,12 +8,12 @@ class GlabTui < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/rcieri/glab-tui/releases/download/v0.9.4/glab-tui-macos-amd64.tar.gz"
-      sha256 "f8e1540daf13c05ddc7af946fdff6f57699171525dfe01807faca095fb0f01e0"
+      url "https://github.com/rcieri/glab-tui/releases/download/v0.9.5/glab-tui-macos-amd64.tar.gz"
+      sha256 "f7254e9e31399523459364e9a20562f02c9d6d7cab5852bd62f71e394ce95009"
     end
     on_arm do
-      url "https://github.com/rcieri/glab-tui/releases/download/v0.9.4/glab-tui-macos-arm64.tar.gz"
-      sha256 "8ac3df73e6aa435355ae10c179cc6945213625e65be936d3cfaec2f543807b2b"
+      url "https://github.com/rcieri/glab-tui/releases/download/v0.9.5/glab-tui-macos-arm64.tar.gz"
+      sha256 "a95dbbb7fa7d129b5f27737332100e2ff520a69e5b88256d97aa7b5c6b20987d"
     end
   end
 
@@ -21,12 +21,12 @@ class GlabTui < Formula
   # version, matching Homebrew's minimum glibc support baseline.
   on_linux do
     on_intel do
-      url "https://github.com/rcieri/glab-tui/releases/download/v0.9.4/glab-tui-linux-amd64-musl.tar.gz"
-      sha256 "17883105ad64bbff7e7c21db5f50b7bf605e99b72eb9e4fa605b6c8e09fb4e23"
+      url "https://github.com/rcieri/glab-tui/releases/download/v0.9.5/glab-tui-linux-amd64-musl.tar.gz"
+      sha256 "9a10a8225f3f16d866047a3f304b1161143f81a0d50097ccc7e99c9a8002b869"
     end
     on_arm do
-      url "https://github.com/rcieri/glab-tui/releases/download/v0.9.4/glab-tui-linux-arm64-musl.tar.gz"
-      sha256 "4c47372e2db53df956f199e9e400a271d3e8dc55a56d1a468e4c6116dbd11911"
+      url "https://github.com/rcieri/glab-tui/releases/download/v0.9.5/glab-tui-linux-arm64-musl.tar.gz"
+      sha256 "0ea9102af7a2135f4fc252613a897ae92f6c0983b2e05f6a77e51063adca7345"
     end
   end
 
