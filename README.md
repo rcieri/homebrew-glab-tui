@@ -1,21 +1,12 @@
-# Homebrew tap for glab-tui
+# Homebrew tap for glab-tui (Deprecated)
 
-## Usage
+> **Deprecated:** `glab-tui` is now in [Homebrew Core](https://formulae.brew.sh/formula/glab-tui). This tap is no longer maintained.
+
+## Migration
 
 ```sh
-brew tap rcieri/glab-tui
+brew untap rcieri/glab-tui
 brew install glab-tui
 ```
 
-## Updating
-
-The formula is auto-updated daily by a GitHub Actions workflow that checks for
-new releases of [glab-tui](https://github.com/rcieri/glab-tui) and updates the
-URLs and checksums automatically. You can also trigger it manually from the
-Actions tab.
-
-To check for a newer version manually:
-
-```sh
-brew livecheck glab-tui
-```
+`tap_migrations.json` is configured so existing tap users will be migrated to `homebrew/core` automatically on `brew update`.
